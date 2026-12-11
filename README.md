@@ -56,7 +56,7 @@ A one-page, static personal resume site: plain HTML, CSS and a few lines of vani
 - **Content mirrored from the vault's master resume**
   - Single source of truth: `master-resume.md` in my private notes.
   - Same sections and same bullet wording (only the section order differs), so the site never disagrees with the resume I send out.
-  - Only intentional differences: no email/phone/LinkedIn in the header, GitHub shown as a link, and project titles are plain text (no repo links yet).
+  - Only intentional differences: no email/phone/LinkedIn in the header, GitHub shown as a link, each project title carries a link to its public GitHub repo, and the section order differs.
 
 ## How to update the content
 

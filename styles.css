@@ -360,6 +360,15 @@ section > .bullets {
   margin: 0.6in;
 }
 
+/* Repo link beside each project title */
+.repo-link {
+  display: inline-block;
+  margin-left: 0.5em;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
 @media print {
   :root,
   [data-theme="dark"] {
