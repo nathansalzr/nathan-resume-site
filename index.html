@@ -120,45 +120,54 @@
 
     <section aria-labelledby="summary-h">
       <h2 id="summary-h">PROFESSIONAL SUMMARY</h2>
-      <p>Computer Science student (B.S., California State University, Long Beach, December 2026) targeting entry-level cybersecurity, secure software and software quality roles, including defense programs. Built end-to-end encryption (E2EE) that defeats a demonstrated man-in-the-middle attack, and delivered test-heavy full-stack projects through continuous integration (CI) pipelines on teams of 4 to 6. Brings three years as a director leading a 10-person sales team with monthly revenue accountability. Preparing for CompTIA Security+ (December 2026).</p>
+      <p>Computer Science student (B.S., California State University, Long Beach, December 2026) targeting entry-level cybersecurity, secure software and software quality roles, including defense programs. As a Cloud &amp; IT Intern at The Mold Shop, set up the company's Amazon Web Services (AWS) infrastructure and security controls, including single sign-on, secrets management and threat detection. Built end-to-end encryption (E2EE) that defeats a demonstrated man-in-the-middle attack, and delivered test-heavy full-stack projects through continuous integration (CI) pipelines on teams of 4 to 6. Brings three years as a director leading a 10-person sales team with monthly revenue accountability. Preparing for CompTIA Security+ (December 2026).</p>
     </section>
 
-    <section aria-labelledby="skills-h">
-      <h2 id="skills-h">TECHNICAL SKILLS</h2>
-      <dl class="skills">
-        <div class="skill-row">
-          <dt>Security:</dt>
-          <dd>applied cryptography (X25519, ECDH, AES-256-GCM, HKDF-SHA256, SHA-256), threat modeling, man-in-the-middle (MITM) attack and defense, trust-on-first-use (TOFU) key pinning, authentication and session security, password hashing, dependency vulnerability remediation (npm audit), secret management</dd>
-        </div>
-        <div class="skill-row">
-          <dt>Networking:</dt>
-          <dd>TCP sockets, protocol design and message framing, Wireshark packet analysis, client/relay/server architecture, graph-based network analysis (NetworkX)</dd>
-        </div>
-        <div class="skill-row">
-          <dt>Languages:</dt>
-          <dd>Python, JavaScript, TypeScript, SQL</dd>
-        </div>
-        <div class="skill-row">
-          <dt>Web/Backend:</dt>
-          <dd>Node.js, Express, Next.js, React, REST APIs, MongoDB, Mongoose, PostgreSQL, Drizzle ORM, Streamlit</dd>
-        </div>
-        <div class="skill-row">
-          <dt>Testing &amp; Quality:</dt>
-          <dd>pytest, Vitest, Supertest, React Testing Library, unit, integration, API and acceptance testing, linting (ruff, ESLint), type checking, code review, requirements-to-test traceability</dd>
-        </div>
-        <div class="skill-row">
-          <dt>DevOps &amp; Process:</dt>
-          <dd>GitHub Actions CI/CD, Git branching and pull requests, Agile/Scrum, user stories and acceptance criteria, database migrations, monorepos (Turborepo, pnpm)</dd>
-        </div>
-        <div class="skill-row">
-          <dt>Cloud:</dt>
-          <dd>Amazon Web Services (AWS): ECS Fargate, RDS, VPC, Application Load Balancer, IAM Identity Center, Secrets Manager, WAF, GuardDuty, Security Hub, Inspector, CloudWatch; Terraform; Docker</dd>
-        </div>
-        <div class="skill-row">
-          <dt>Platforms:</dt>
-          <dd>Linux, Windows, macOS</dd>
-        </div>
-      </dl>
+    <section aria-labelledby="education-h">
+      <h2 id="education-h">EDUCATION &amp; CERTIFICATIONS</h2>
+
+      <article class="entry">
+        <h3>California State University, Long Beach — B.S. Computer Science</h3>
+        <p class="date">Dec 2026</p>
+        <p class="body-text">Relevant coursework: Computer Security (CECS 378), Software Project Management &amp; Testing (CECS 443), Dynamic Networks (CECS 427)</p>
+      </article>
+
+      <article class="entry">
+        <h3>CompTIA Security+</h3>
+        <p class="date">Expected Dec 2026</p>
+      </article>
+
+      <article class="entry">
+        <h3>Google Cybersecurity Professional Certificate (Coursera)</h3>
+        <p class="date">In progress</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="experience-h">
+      <h2 id="experience-h">PROFESSIONAL EXPERIENCE</h2>
+
+      <article class="entry">
+        <h3>The Mold Shop — Cloud &amp; IT Intern</h3>
+        <p class="date">May 2026 – Present</p>
+        <ul class="bullets">
+          <li>Set up the company's web application infrastructure on Amazon Web Services (AWS): Docker containers on Elastic Container Service (ECS) with Fargate and an Amazon RDS database in private subnets of a custom Virtual Private Cloud (VPC), behind an Application Load Balancer with HTTPS certificates from AWS Certificate Manager</li>
+          <li>Defined the VPC, database and compute as infrastructure as code (IaC) with Terraform, automated builds and deployments with GitHub Actions, and set up Amazon CloudWatch logs and alerts</li>
+          <li>Enforced single sign-on (SSO) and multi-factor authentication (MFA) through IAM Identity Center, gave the application an IAM role in place of hardcoded access keys, and moved database passwords and API keys into AWS Secrets Manager</li>
+          <li>Enabled AWS WAF on the load balancer against SQL injection and cross-site scripting, Amazon GuardDuty threat detection, and Security Hub and Amazon Inspector to flag misconfigurations and vulnerable container images</li>
+          <li>Set up file-management security to protect company files</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3>Camp Downey Transformation Center — Director</h3>
+        <p class="date">Sep 2023 – Aug 2026</p>
+        <ul class="bullets">
+          <li>Led a sales team of 10 employees for three years, hiring and training new staff onto the team</li>
+          <li>Generated an average of $45K per month in revenue by planning and running monthly sales strategies</li>
+          <li>Managed sales reports, new-member records and fitness programs in the GymSales customer relationship management (CRM) system and Excel spreadsheets</li>
+          <li>Managed financial records alongside sales and customer data</li>
+        </ul>
+      </article>
     </section>
 
     <section aria-labelledby="projects-h">
@@ -231,51 +240,42 @@
       </article>
     </section>
 
-    <section aria-labelledby="experience-h">
-      <h2 id="experience-h">PROFESSIONAL EXPERIENCE</h2>
-
-      <article class="entry">
-        <h3>The Mold Shop — Cloud &amp; IT Intern</h3>
-        <p class="date">May 2026 – Present</p>
-        <ul class="bullets">
-          <li>Set up the company's web application infrastructure on Amazon Web Services (AWS): Docker containers on Elastic Container Service (ECS) with Fargate and an Amazon RDS database in private subnets of a custom Virtual Private Cloud (VPC), behind an Application Load Balancer with HTTPS certificates from AWS Certificate Manager</li>
-          <li>Defined the VPC, database and compute as infrastructure as code (IaC) with Terraform, automated builds and deployments with GitHub Actions, and set up Amazon CloudWatch logs and alerts</li>
-          <li>Enforced single sign-on (SSO) and multi-factor authentication (MFA) through IAM Identity Center, gave the application an IAM role in place of hardcoded access keys, and moved database passwords and API keys into AWS Secrets Manager</li>
-          <li>Enabled AWS WAF on the load balancer against SQL injection and cross-site scripting, Amazon GuardDuty threat detection, and Security Hub and Amazon Inspector to flag misconfigurations and vulnerable container images</li>
-          <li>Set up file-management security to protect company files</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <h3>Camp Downey Transformation Center — Director</h3>
-        <p class="date">Sep 2023 – Aug 2026</p>
-        <ul class="bullets">
-          <li>Led a sales team of 10 employees for three years, hiring and training new staff onto the team</li>
-          <li>Generated an average of $45K per month in revenue by planning and running monthly sales strategies</li>
-          <li>Managed sales reports, new-member records and fitness programs in the GymSales customer relationship management (CRM) system and Excel spreadsheets</li>
-          <li>Managed financial records alongside sales and customer data</li>
-        </ul>
-      </article>
-    </section>
-
-    <section aria-labelledby="education-h">
-      <h2 id="education-h">EDUCATION &amp; CERTIFICATIONS</h2>
-
-      <article class="entry">
-        <h3>California State University, Long Beach — B.S. Computer Science</h3>
-        <p class="date">Dec 2026</p>
-        <p class="body-text">Relevant coursework: Computer Security (CECS 378), Software Project Management &amp; Testing (CECS 443), Dynamic Networks (CECS 427)</p>
-      </article>
-
-      <article class="entry">
-        <h3>CompTIA Security+</h3>
-        <p class="date">Expected Dec 2026</p>
-      </article>
-
-      <article class="entry">
-        <h3>Google Cybersecurity Professional Certificate (Coursera)</h3>
-        <p class="date">In progress</p>
-      </article>
+    <section aria-labelledby="skills-h">
+      <h2 id="skills-h">TECHNICAL SKILLS</h2>
+      <dl class="skills">
+        <div class="skill-row">
+          <dt>Security:</dt>
+          <dd>applied cryptography (X25519, ECDH, AES-256-GCM, HKDF-SHA256, SHA-256), threat modeling, man-in-the-middle (MITM) attack and defense, trust-on-first-use (TOFU) key pinning, authentication and session security, password hashing, dependency vulnerability remediation (npm audit), secret management</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Networking:</dt>
+          <dd>TCP sockets, protocol design and message framing, Wireshark packet analysis, client/relay/server architecture, graph-based network analysis (NetworkX)</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Languages:</dt>
+          <dd>Python, JavaScript, TypeScript, SQL</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Web/Backend:</dt>
+          <dd>Node.js, Express, Next.js, React, REST APIs, MongoDB, Mongoose, PostgreSQL, Drizzle ORM, Streamlit</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Testing &amp; Quality:</dt>
+          <dd>pytest, Vitest, Supertest, React Testing Library, unit, integration, API and acceptance testing, linting (ruff, ESLint), type checking, code review, requirements-to-test traceability</dd>
+        </div>
+        <div class="skill-row">
+          <dt>DevOps &amp; Process:</dt>
+          <dd>GitHub Actions CI/CD, Git branching and pull requests, Agile/Scrum, user stories and acceptance criteria, database migrations, monorepos (Turborepo, pnpm)</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Cloud:</dt>
+          <dd>Amazon Web Services (AWS): ECS Fargate, RDS, VPC, Application Load Balancer, IAM Identity Center, Secrets Manager, WAF, GuardDuty, Security Hub, Inspector, CloudWatch; Terraform; Docker</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Platforms:</dt>
+          <dd>Linux, Windows, macOS</dd>
+        </div>
+      </dl>
     </section>
 
     <section aria-labelledby="leadership-h">

@@ -5,7 +5,7 @@ A one-page, static personal resume site: plain HTML, CSS and a few lines of vani
 ## What the site is
 
 - A web version of my resume, designed to read like a clean printed resume on a centered "paper" card.
-- Sections in the same order as my master resume: Professional Summary, Technical Skills, Projects, Professional Experience, Education & Certifications, Leadership & Process.
+- Section order on the site: Professional Summary, Education & Certifications, Professional Experience, Projects, Technical Skills, Leadership & Process. Education and work experience come first so a visitor sees the degree and professional work before the project detail; the master resume keeps Skills and Projects first for ATS keyword matching.
 - Has a light/dark theme toggle and a "Print / Save as PDF" button that produces an ATS-friendly PDF.
 - Works offline: if Google Fonts can't load, it falls back to Georgia and the system sans-serif font.
 
@@ -55,7 +55,7 @@ A one-page, static personal resume site: plain HTML, CSS and a few lines of vani
 
 - **Content mirrored from the vault's master resume**
   - Single source of truth: `master-resume.md` in my private notes.
-  - Same sections, same order, same bullet wording, so the site never disagrees with the resume I send out.
+  - Same sections and same bullet wording (only the section order differs), so the site never disagrees with the resume I send out.
   - Only intentional differences: no email/phone/LinkedIn in the header, GitHub shown as a link, and project titles are plain text (no repo links yet).
 
 ## How to update the content
