@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Dependencies / build output (none used, kept as a safety net)
+node_modules/
+dist/
+build/
+.cache/
+
+# Logs and local exports
+*.log
+*.pdf

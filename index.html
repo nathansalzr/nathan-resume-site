@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nathan Salazar | Cybersecurity &amp; Software Engineering</title>
+  <meta name="description" content="Resume of Nathan Salazar, Computer Science student at California State University, Long Beach, targeting entry-level cybersecurity, secure software and software quality roles.">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Nathan Salazar | Cybersecurity &amp; Software Engineering">
+  <meta property="og:description" content="Computer Science student (CSULB, December 2026) targeting entry-level cybersecurity, secure software and software quality roles.">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2933'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%23ffffff'%3ENS%3C/text%3E%3C/svg%3E">
+
+  <!-- Apply the saved or system theme before first paint to avoid a light/dark flash. -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nathan Salazar",
+    "url": "https://github.com/nathansalzr",
+    "sameAs": ["https://github.com/nathansalzr"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Downey",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "California State University, Long Beach",
+      "alternateName": "CSULB"
+    },
+    "knowsAbout": [
+      "Applied cryptography",
+      "Threat modeling",
+      "Man-in-the-middle (MITM) attack and defense",
+      "Authentication and session security",
+      "Secret management",
+      "Wireshark packet analysis",
+      "TCP sockets",
+      "Protocol design and message framing",
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "Node.js",
+      "Express",
+      "Next.js",
+      "React",
+      "MongoDB",
+      "PostgreSQL",
+      "pytest",
+      "Vitest",
+      "GitHub Actions CI/CD",
+      "Agile/Scrum",
+      "Amazon Web Services (AWS)",
+      "Linux"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="paper">
+
+    <header class="masthead">
+      <div class="toolbar" role="group" aria-label="Page controls">
+        <button type="button" class="tool-btn" id="print-btn" aria-label="Print or save this resume as a PDF">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Print / Save as PDF</span>
+        </button>
+        <button type="button" class="tool-btn icon-only" id="theme-toggle" aria-label="Switch to dark theme">
+          <svg class="icon-moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <h1>Nathan Salazar</h1>
+
+      <p class="contact">
+        <span>Downey, CA</span>
+        <span class="sep" aria-hidden="true">|</span>
+        <a href="https://github.com/nathansalzr" rel="noopener">GitHub</a>
+        <span class="sep" aria-hidden="true">|</span>
+        <span>U.S. Citizen, eligible for security clearance</span>
+        <!--
+          ===== ADD LINKEDIN / EMAIL HERE LATER =====
+          Copy the pattern above (a separator, then the item), e.g.:
+          <span class="sep" aria-hidden="true">|</span>
+          <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a>
+          <span class="sep" aria-hidden="true">|</span>
+          <a href="mailto:YOU@example.com">YOU@example.com</a>
+          Keep phone number off the public site.
+          Also add the LinkedIn URL to "sameAs" in the JSON-LD block in <head>.
+          ===========================================
+        -->
+      </p>
+    </header>
+
+    <main id="main">
+
+    <section aria-labelledby="summary-h">
+      <h2 id="summary-h">PROFESSIONAL SUMMARY</h2>
+      <p>Computer Science student (B.S., California State University, Long Beach, December 2026) targeting entry-level cybersecurity, secure software and software quality roles, including defense programs. Built end-to-end encryption (E2EE) that defeats a demonstrated man-in-the-middle attack, and delivered test-heavy full-stack projects through continuous integration (CI) pipelines on teams of 4 to 6. Brings three years as a director leading a 10-person sales team with monthly revenue accountability. Preparing for CompTIA Security+ (December 2026).</p>
+    </section>
+
+    <section aria-labelledby="skills-h">
+      <h2 id="skills-h">TECHNICAL SKILLS</h2>
+      <dl class="skills">
+        <div class="skill-row">
+          <dt>Security:</dt>
+          <dd>applied cryptography (X25519, ECDH, AES-256-GCM, HKDF-SHA256, SHA-256), threat modeling, man-in-the-middle (MITM) attack and defense, trust-on-first-use (TOFU) key pinning, authentication and session security, password hashing, dependency vulnerability remediation (npm audit), secret management</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Networking:</dt>
+          <dd>TCP sockets, protocol design and message framing, Wireshark packet analysis, client/relay/server architecture, graph-based network analysis (NetworkX)</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Languages:</dt>
+          <dd>Python, JavaScript, TypeScript, SQL</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Web/Backend:</dt>
+          <dd>Node.js, Express, Next.js, React, REST APIs, MongoDB, Mongoose, PostgreSQL, Drizzle ORM, Streamlit</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Testing &amp; Quality:</dt>
+          <dd>pytest, Vitest, Supertest, React Testing Library, unit, integration, API and acceptance testing, linting (ruff, ESLint), type checking, code review, requirements-to-test traceability</dd>
+        </div>
+        <div class="skill-row">
+          <dt>DevOps &amp; Process:</dt>
+          <dd>GitHub Actions CI/CD, Git branching and pull requests, Agile/Scrum, user stories and acceptance criteria, database migrations, monorepos (Turborepo, pnpm)</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Cloud:</dt>
+          <dd>Amazon Web Services (AWS)</dd>
+        </div>
+        <div class="skill-row">
+          <dt>Platforms:</dt>
+          <dd>Linux, Windows, macOS</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="projects-h">
+      <h2 id="projects-h">PROJECTS</h2>
+
+      <article class="entry">
+        <h3>E2EE Chat: End-to-End Encrypted Terminal Chat</h3>
+        <p class="date">Nov 2026</p>
+        <p class="meta">CECS 378 Computer Security, CSULB <span class="sep" aria-hidden="true">|</span> Lead developer, team of 4 (38 of 41 commits)</p>
+        <ul class="chips" aria-label="Tools">
+          <li>Python 3.12</li><li>cryptography</li><li>Wireshark</li><li>pytest</li><li>ruff</li><li>GitHub Actions</li>
+        </ul>
+        <ul class="bullets">
+          <li>Designed a length-prefixed TCP message protocol (4-byte length prefix, UTF-8 JSON, 64 KiB cap), wrote the team's protocol specification, and built the relay server and client with tests</li>
+          <li>Built a man-in-the-middle (MITM) proxy with logging, relay and a tamper mode that modifies messages in transit; captured plaintext traffic in Wireshark as evidence of the vulnerability</li>
+          <li>Implemented end-to-end encryption with X25519 elliptic-curve Diffie-Hellman (ECDH) key exchange, HKDF-SHA256 session key derivation and AES-256-GCM authenticated encryption, so tampered messages and plaintext downgrade attempts are rejected</li>
+          <li>Added SHA-256 public key fingerprints and a trust-on-first-use (TOFU) key-change alarm, proven against a key-swap attack demo; wrote security tests showing no private key ever crosses the wire through the MITM</li>
+          <li>Ran pytest and ruff in GitHub Actions continuous integration (CI) on Ubuntu, Windows and macOS; fixed robustness bugs including corrupt key files, Ctrl+C during the handshake and unsafe concurrent socket sends</li>
+          <li>Built a localhost web UI for the live demo and documented each use case with a development log and evidence folder</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3>Dime Detective: Personal Finance Web App</h3>
+        <p class="date">Sep 2026 – Nov 2026</p>
+        <p class="meta">CECS 443 Software Project Management &amp; Testing, CSULB <span class="sep" aria-hidden="true">|</span> Top contributor, team of 5 (about 40 of 62 commits)</p>
+        <ul class="chips" aria-label="Tools">
+          <li>Node.js</li><li>Express</li><li>MongoDB Atlas</li><li>React</li><li>Vitest</li><li>Supertest</li><li>GitHub Actions</li>
+        </ul>
+        <ul class="bullets">
+          <li>Scaffolded the full project (Express API, React client, test setup, CI pipeline and roadmap) and wrote the API contract and shared HTTP error handling</li>
+          <li>Built account security with server sessions (express-session, connect-mongo), bcryptjs password hashing, protected routes and per-user data isolation</li>
+          <li>Built transactions, budgets, bills, savings goals, monthly reports and a 6-month trend API, plus a dashboard whose panels load independently with error, retry and slow-load states</li>
+          <li>Remediated npm audit vulnerabilities by updating body-parser, qs, vite and undici; fixed code-review findings including expired-session handling, failed-save rollback and double submits</li>
+          <li>Tested with 29 unit, integration and API test files (Vitest, Supertest, React Testing Library, mongodb-memory-server), gated by a GitHub Actions pipeline (lint, test, build)</li>
+          <li>Ran Agile sprints with user stories, task IDs, sprint walkthroughs and feature branches merged by pull request</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3>Canvas+: Student Productivity Platform</h3>
+        <p class="date">Sep 2026 – Dec 2026</p>
+        <p class="meta">Team project (CECS 491B), CSULB <span class="sep" aria-hidden="true">|</span> Integration lead, team of 5+</p>
+        <ul class="chips" aria-label="Tools">
+          <li>TypeScript</li><li>Next.js</li><li>React</li><li>PostgreSQL</li><li>Drizzle ORM</li><li>Better Auth</li><li>Turborepo</li><li>GitHub Actions</li>
+        </ul>
+        <ul class="bullets">
+          <li>Led final-release integration: merged five teammates' feature branches (Google Calendar sync, site blocker, reward settings, smart scheduler and others), connected the Smart Scheduler to the background job queue and removed legacy code</li>
+          <li>Built Canvas learning management system (LMS) sync with cookie-based authentication, a study timer and study analytics</li>
+          <li>Built customizable dashboard widgets, selectable themes, an onboarding wizard and an in-app walkthrough</li>
+          <li>Delivered work through a seven-stage CI pipeline (install, migrate, lint, typecheck, test, integration test, build) in a pnpm/Turborepo monorepo with a web app, Chrome/Firefox extension and job worker, backed by 47 Vitest test files plus integration tests</li>
+          <li>Updated the team's Requirements Specification (51 pp), Design Document (31 pp) and Test Specification (32 pp) for the final release with version tables and marked changes, and kept the README, User Manual and Developer Guide current</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3>Detour LA: Transit Network Resilience Analysis</h3>
+        <p class="date">Oct 2026 – Dec 2026</p>
+        <p class="meta">CECS 427 Dynamic Networks, CSULB <span class="sep" aria-hidden="true">|</span> Project manager, team of 6; wrote most of the code (35 of 37 commits)</p>
+        <ul class="chips" aria-label="Tools">
+          <li>Python 3.11</li><li>NetworkX</li><li>GTFS</li><li>Streamlit</li><li>Plotly</li><li>pytest</li>
+        </ul>
+        <ul class="bullets">
+          <li>Modeled LA Metro's rail network from General Transit Feed Specification (GTFS) schedule data as a NetworkX graph (110 stations, 112 segments), with a data loader, merge rules and sample-data tests</li>
+          <li>Identified single points of failure using betweenness centrality, articulation points and bridges</li>
+          <li>Built a resilience simulation comparing random closures (mean of 20 seeded runs) with targeted closures (most connections, busiest station)</li>
+          <li>Built a Streamlit map app (trip planner, critical stations, stress test) with all logic kept in tested modules</li>
+          <li>Wrote the requirements, user stories and use cases with acceptance criteria and "done when" checklists, plus the US-2 acceptance tests; reviewed and merged a teammate's rerouting pull request; final QA run passed 98 tests</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="experience-h">
+      <h2 id="experience-h">PROFESSIONAL EXPERIENCE</h2>
+
+      <article class="entry">
+        <h3>The Mold Shop — Cloud &amp; IT Intern</h3>
+        <p class="date">Summer 2026 – Present</p>
+        <ul class="bullets">
+          <li>Set up the company's cloud infrastructure and systems on Amazon Web Services (AWS)</li>
+          <li>Set up file-management security to protect company files</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <h3>Camp Downey Transformation Center — Director</h3>
+        <p class="date">Sep 2023 – Aug 2026</p>
+        <ul class="bullets">
+          <li>Led a sales team of 10 employees for three years</li>
+          <li>Generated an average of $45K per month in revenue by planning and running monthly sales strategies</li>
+          <li>Managed customer and sales data in customer relationship management (CRM) systems and databases</li>
+          <li>Managed financial records alongside sales and customer data</li>
+        </ul>
+      </article>
+    </section>
+
+    <section aria-labelledby="education-h">
+      <h2 id="education-h">EDUCATION &amp; CERTIFICATIONS</h2>
+
+      <article class="entry">
+        <h3>California State University, Long Beach — B.S. Computer Science</h3>
+        <p class="date">Dec 2026</p>
+        <p class="body-text">Relevant coursework: Computer Security (CECS 378), Software Project Management &amp; Testing (CECS 443), Dynamic Networks (CECS 427)</p>
+      </article>
+
+      <article class="entry">
+        <h3>CompTIA Security+</h3>
+        <p class="date">Expected Dec 2026</p>
+      </article>
+
+      <article class="entry">
+        <h3>Google Cybersecurity Professional Certificate (Coursera)</h3>
+        <p class="date">In progress</p>
+      </article>
+    </section>
+
+    <section aria-labelledby="leadership-h">
+      <h2 id="leadership-h">LEADERSHIP &amp; PROCESS</h2>
+      <ul class="bullets">
+        <li>Held team roles from lead developer (team of 4) and integration lead (team of 5+) to project manager (team of 6) and director (team of 10)</li>
+        <li>E2EE Chat: wrote a roadmap of six use cases with "done when" criteria and a Definition of Done, and traced each acceptance criterion to named tests</li>
+        <li>E2EE Chat: built the backlog workbook (53 tasks, 89 hours) and cut scope from four sprints to one, recorded in a scope-change log</li>
+        <li>Dime Detective: verified every acceptance criterion manually in the browser against the real database, alongside API and UI tests</li>
+      </ul>
+    </section>
+
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>Nathan Salazar · Downey, CA · <a href="https://github.com/nathansalzr" rel="noopener">github.com/nathansalzr</a></p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
