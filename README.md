@@ -47,16 +47,16 @@ A one-page, static personal resume site: plain HTML, CSS and a few lines of vani
   - In print: white background, black text, no card shadow or buttons, uncoloured links, 10.5pt body, 0.6in margins, and entries kept from splitting across pages.
   - The result looks like a plain ATS-style resume.
 
-- **Why no email, phone or chatbot**
-  - Email and phone on a public page attract scrapers and spam; recruiters can reach me through GitHub (and LinkedIn once added).
-  - A marked comment in the header shows exactly where to add LinkedIn or email later.
+- **Why no phone or chatbot**
+  - A phone number on a public page attracts scrapers and spam; recruiters can reach me by the email in the header, through GitHub, or LinkedIn once added.
+  - A marked comment in the header shows exactly where to add LinkedIn later.
   - No chatbot, analytics or third-party scripts: nothing tracks visitors, and there's no risk of a bot making claims my resume doesn't.
   - The only external request is the Google Fonts stylesheet, and the page works without it.
 
 - **Content mirrored from the vault's master resume**
   - Single source of truth: `master-resume.md` in my private notes.
   - Same sections and same bullet wording (only the section order differs), so the site never disagrees with the resume I send out.
-  - Only intentional differences: no email/phone/LinkedIn in the header, GitHub shown as a link, each project title carries a link to its public GitHub repo, and the section order differs.
+  - Only intentional differences: no phone/LinkedIn in the header, GitHub shown as a link, each project title carries a link to its public GitHub repo, and the section order differs.
 
 ## How to update the content
 
